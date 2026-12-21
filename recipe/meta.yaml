@@ -3,7 +3,7 @@
 
 package:
   name: r-mdmr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1cfe0494cf09659b27025f796f56d46444ec56d3d323645410f5ee8f94b49aba
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
